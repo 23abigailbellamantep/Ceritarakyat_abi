@@ -1,0 +1,255 @@
+/* Palet Warna: Cokelat Tua (#4B3832), Krem (#FAF0E6), Emas (#DAA520), Tanah/Taupe (#8B7355) */
+
+body {
+    font-family: 'Merriweather', serif;
+    margin: 0;
+    padding: 0;
+    background-color: #FAF0E6; /* Latar belakang Krem */
+    color: #4B3832; /* Teks Cokelat Tua */
+    line-height: 1.7;
+    scroll-behavior: smooth;
+}
+
+/* --- Header & Navigasi --- */
+header {
+    background-color: #4B3832; 
+    color: #FAF0E6;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.logo {
+    font-family: 'Lora', serif;
+    font-size: 1.8em;
+    font-weight: 700;
+    color: #DAA520; /* Emas */
+}
+
+#nav-menu a {
+    color: #FAF0E6;
+    text-decoration: none;
+    margin-left: 35px;
+    font-weight: 400;
+    transition: color 0.3s;
+}
+
+#nav-menu a:hover {
+    color: #DAA520; /* Emas */
+}
+
+.menu-toggle {
+    display: none;
+    font-size: 1.5em;
+    cursor: pointer;
+    color: #DAA520;
+}
+
+/* --- Hero Section --- */
+.hero-section {
+    /* Ganti URL placeholder ini dengan path gambar Anda yang sebenarnya jika ingin latar belakang khusus */
+    background: linear-gradient(rgba(75, 56, 50, 0.7), rgba(75, 56, 50, 0.9)), 
+                url('images/latar_wayang.jpg') no-repeat center center/cover; 
+    min-height: 450px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.hero-section h1 {
+    font-family: 'Lora', serif;
+    font-size: 3em;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+}
+
+.hero-section p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+    color: #FFFAFA;
+}
+
+.cta-button {
+    background-color: #DAA520; /* Emas */
+    color: #4B3832;
+    text-decoration: none;
+    padding: 12px 35px;
+    border-radius: 5px;
+    font-size: 1.1em;
+    font-weight: 700;
+    transition: background-color 0.3s;
+}
+
+.cta-button:hover {
+    background-color: #C0A045; 
+}
+
+/* --- Story List Section (Koleksi) --- */
+.story-list-section {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.story-list-section h2 {
+    font-family: 'Lora', serif;
+    font-size: 2.5em;
+    color: #8B7355; /* Warna Tanah */
+    margin-bottom: 40px;
+}
+
+.story-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.story-card {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    text-align: left;
+    transition: transform 0.3s, box-shadow 0.3s;
+    cursor: pointer;
+}
+
+.story-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(139, 115, 85, 0.5);
+}
+
+.story-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover; /* Penting agar gambar terlihat bagus tanpa terdistorsi */
+    display: block;
+}
+
+.story-card-content {
+    padding: 20px;
+}
+
+.story-card h3 {
+    font-family: 'Lora', serif;
+    font-size: 1.6em;
+    color: #4B3832;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.story-card p {
+    font-size: 0.95em;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.story-card .region {
+    display: inline-block;
+    background-color: #8B7355; /* Warna Tanah */
+    color: white;
+    padding: 5px 10px;
+    border-radius: 3px;
+    font-size: 0.8em;
+    font-weight: 700;
+}
+
+.load-more {
+    margin-top: 50px;
+    font-size: 1.1em;
+    color: #DAA520;
+    cursor: pointer;
+    font-weight: 700;
+    transition: color 0.3s;
+}
+
+.load-more:hover {
+    color: #4B3832;
+}
+
+/* --- Info Section (Peta Legenda) --- */
+.info-section {
+    background-color: #FFF8DC; 
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.info-section h2 {
+    font-family: 'Lora', serif;
+    font-size: 2.2em;
+    color: #4B3832;
+    margin-bottom: 20px;
+}
+
+.map-placeholder {
+    width: 100%;
+    max-width: 800px;
+    height: 300px;
+    background-color: #E6E6E6; 
+    margin: 30px auto;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5em;
+    color: #8B7355;
+    border: 3px dashed #8B7355;
+}
+
+/* --- Footer --- */
+footer {
+    background-color: #4B3832;
+    color: #FAF0E6;
+    text-align: center;
+    padding: 25px;
+    font-size: 0.9em;
+}
+
+/* --- Responsivitas (Mobile) --- */
+@media (max-width: 768px) {
+    /* Menu Navigasi Mobile */
+    #nav-menu {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        width: 100%;
+        background-color: #4B3832;
+        box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+        text-align: center;
+        border-top: 1px solid #8B7355;
+    }
+
+    #nav-menu a {
+        margin: 10px 0;
+        padding: 10px 0;
+        border-bottom: 1px solid #5C4B40;
+    }
+
+    #nav-menu.active {
+        display: flex;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    /* Penyesuaian ukuran font pada mobile */
+    .hero-section h1 {
+        font-size: 2.2em;
+    }
+    .hero-section p {
+        font-size: 1em;
+    }
+}

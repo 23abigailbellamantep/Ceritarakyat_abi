@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nusantara Kisah | Cerita Rakyat Indonesia</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&family=Merriweather:wght@300;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Nusantara Kisah 📜</div>
+        <nav id="nav-menu">
+            <a href="#home">Beranda</a>
+            <a href="#koleksi">Koleksi</a>
+            <a href="#peta">Asal Daerah</a>
+        </nav>
+        <div class="menu-toggle" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero-section">
+            <h1>Jelajahi Warisan Budaya Indonesia</h1>
+            <p>Kumpulan legenda, mitos, dan dongeng abadi dari Sabang sampai Merauke.</p>
+            <a href="#koleksi" class="cta-button">Baca Sekarang</a>
+        </section>
+
+        <section id="koleksi" class="story-list-section">
+            <h2>Kisah Abadi Indonesia</h2>
+            
+            <div class="story-grid">
+                
+                <div class="story-card" onclick="alert('Anda memilih Sangkuriang!')">
+                    <img src="img/sangkuriang.jpg" alt="Ilustrasi Sangkuriang">
+                    <div class="story-card-content">
+                        <h3>Sangkuriang & Tangkuban Perahu</h3>
+                        <span class="region"><i class="fas fa-map-marker-alt"></i> Jawa Barat</span>
+                        <p>Kisah cinta terlarang antara ibu dan anak yang melahirkan gunung.</p>
+                    </div>
+                </div>
+
+                <div class="story-card" onclick="alert('Anda memilih Malin Kundang!')">
+                    <img src="img/MAlin.jpg" alt="Ilustrasi Malin Kundang">
+                    <div class="story-card-content">
+                        <h3>Malin Kundang</h3>
+                        <span class="region"><i class="fas fa-map-marker-alt"></i> Sumatera Barat</span>
+                        <p>Kisah anak durhaka yang menolak ibunya dan dikutuk menjadi batu.</p>
+                    </div>
+                </div>
+
+                <div class="story-card" onclick="alert('Anda memilih Danau Toba!')">
+                    <img src="img/danau.jpg" alt="Ilustrasi Danau Toba">
+                    <div class="story-card-content">
+                        <h3>Asal Mula Danau Toba</h3>
+                        <span class="region"><i class="fas fa-map-marker-alt"></i> Sumatera Utara</span>
+                        <p>Legenda tentang seorang petani yang melanggar janji dengan putri ikan.</p>
+                    </div>
+                </div>
+
+                <div class="story-card" onclick="alert('Anda memilih Timun Mas!')">
+                    <img src="img/TImun Mas.jpg" alt="Ilustrasi Timun Mas">
+                    <div class="story-card-content">
+                        <h3>Timun Mas</h3>
+                        <span class="region"><i class="fas fa-map-marker-alt"></i> Jawa Tengah</span>
+                        <p>Kisah keberanian seorang gadis melawan raksasa hijau yang ingin memakannya.</p>
+                    </div>
+                </div>
+                
+                <div class="story-card" onclick="alert('Anda memilih Batu Menangis!')">
+                    <img src="img/batu menangis.jpg" alt="Ilustrasi Batu Menangis">
+                    <div class="story-card-content">
+                        <h3>Batu Menangis</h3>
+                        <span class="region"><i class="fas fa-map-marker-alt"></i> Kalimantan Barat</span>
+                        <p>Kisah gadis sombong yang durhaka terhadap ibunya dan berubah menjadi batu.</p>
+                    </div>
+                </div>
+
+                <div class="story-card" onclick="alert('Anda memilih Roro Jonggrang!')">
+                    <img src="img/roro jongrang.jpg" alt="Ilustrasi Roro Jonggrang">
+                    <div class="story-card-content">
+                        <h3>Roro Jonggrang</h3>
+                        <span class="region"><i class="fas fa-map-marker-alt"></i> Jawa Tengah/Yogyakarta</span>
+                        <p>Permintaan 1000 candi dalam semalam yang berujung pada kutukan.</p>
+                    </div>
+                </div>
+
+                </div>
+            <p class="load-more" id="load-more-btn" style="display: none;">
+                <i class="fas fa-book-reader"></i> Muat Lebih Banyak Cerita 
+            </p>
+        </section>
+
+        <section id="peta" class="info-section">
+            <h2>Peta Legenda</h2>
+            <p>Setiap cerita membawa kita ke sebuah daerah. Temukan di mana Danau Toba dan Tangkuban Perahu berada!</p>
+            <div class="map-placeholder">
+                <i class="fas fa-map"></i> Ilustrasi Peta Interaktif
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Nusantara Kisah. Dipersembahkan untuk pelestarian budaya.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
